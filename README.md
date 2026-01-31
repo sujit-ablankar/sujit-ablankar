@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Sujit 👋
 
-<!--
-**sujit-ablankar/sujit-ablankar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Java Engineer | Spring Boot | Microservices | Payments & Integrations
 
-Here are some ideas to get you started:
+🔹 10+ years of experience building scalable backend systems  
+🔹 Strong in Java, Spring Boot, REST APIs, Kafka, SQL/NoSQL  
+🔹 Experience in payments, partner integrations, and enterprise platforms  
+🔹 Interested in Solution Architecture & Engineering Leadership  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- **Languages:** Java, SQL
+- **Frameworks:** Spring Boot, Spring MVC, Hibernate
+- **Architecture:** Microservices, REST, Event-driven
+- **Messaging:** Kafka, JMS
+- **Databases:** MySQL, PostgreSQL, Couchbase
+- **Tools:** Git, Docker, IntelliJ IDEA
+- **Cloud:** AWS (ECS, basics)
+
+## 📌 Featured Projects
+- 🔗 Payment Integration Service (Spring Boot)
+- 🔗 Kafka-based Event Processor
+- 🔗 REST API Starter Template
+
+## 📫 Connect with me
+- LinkedIn: https://linkedin.com/in/your-link
